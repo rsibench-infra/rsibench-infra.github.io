@@ -34,7 +34,7 @@ const liteWorkloadData = liteSet.rows.map(row => ({
 }));
 const tasks = models[0].tasks.map(t=>t.task);
 const taskNames = ['DeepSeek V4 Flash','GLM-5.2','GLM-5.3','GLM-5.3 Flash','Inkling','Kimi K3','LingBot World 2.0','LLaDA 2.1 Mini','MiniMax H3','Muse Glimmer','Nemotron 3 Ultra','π0.5 LIBERO','Qwen3.8','Qwen3 TTS','Qwen3-VL','Wan 2.2','Qwen3 · GRPO','MiMo 7B RL · SFT','Qwen3 · OPD','Qwen3-VL · GRPO'];
-const github = process.env.NEXT_PUBLIC_PROJECT_GITHUB || '';
+const github = process.env.NEXT_PUBLIC_PROJECT_GITHUB || 'https://github.com/GenSI-THUAIR/RSIBench-Infra';
 function CodeLink({children, className}: {children: React.ReactNode; className?: string}) { return github ? <a className={className} href={github} target="_blank" rel="noreferrer">{children}</a> : <span className={`${className || ''} coming-soon`} title="The public code repository will be announced here."><Github size={16}/> Code coming soon</span>; }
 const base = process.env.NEXT_PUBLIC_BASE_PATH || '';
 function ModelIcon({model}: {model: { icon?: string; color: string }}) {

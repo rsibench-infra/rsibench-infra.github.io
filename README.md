@@ -44,6 +44,6 @@ CHROMIUM_PATH=/path/to/chrome npx playwright test
 
 ## 部署
 
-部署仓库：https://github.com/rsibench-infra/rsibench-infra.github.io 。`.github/workflows/pages.yml` 在 main 推送后执行 GitHub Pages 部署，根域名强制 `NEXT_PUBLIC_BASE_PATH=''`。构建产物为 `out/`。源码链接由 `NEXT_PUBLIC_PROJECT_GITHUB` 配置。
+部署仓库：https://github.com/rsibench-infra/rsibench-infra.github.io 。`.github/workflows/pages.yml` 在 main 推送后执行 GitHub Pages 部署，根域名强制 `NEXT_PUBLIC_BASE_PATH=''`。构建产物为 `out/`。源码链接默认指向 https://github.com/GenSI-THUAIR/RSIBench-Infra ，可通过 `NEXT_PUBLIC_PROJECT_GITHUB` 覆盖。
 
 发布时只提交网站源码、公开数据与当前 manifest 引用的轨迹；保留实验目录和历史来源。上线后核对数据哈希、根路径资源、指标切换和真实轨迹加载。
